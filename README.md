@@ -20,3 +20,14 @@ This project implements a **Book Recommendation System** using **K-Nearest Neigh
 
 ```bash
 git clone https://github.com/<your-username>/<repository-name>.git
+
+2.Open the notebook or script in your Python environment (Jupyter Notebook, VS Code, or directly with Python).
+
+3. Install dependencies (if not already installed):
+
+pip install numpy pandas scikit-learn scipy matplotlib
+
+4. Run the script:
+python fcc_book_recommendation_knn.py
+
+5. The script outputs recommended books for a given title and runs a test to check if the challenge is passed2
